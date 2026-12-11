@@ -1,52 +1,28 @@
----
-hide:
-  - navigation
-  - toc
----
+<div class="hero">
 
-# Никита Костенко
+    <div class="hero__image">
+        <img src="assets/avatar.png" alt="Никита Костенко">
+    </div>
 
-System Administrator
+    <div class="hero__content">
 
-Занимаюсь системным администрированием,
-автоматизацией и развитием инфраструктуры.
+        <h1>Никита Костенко</h1>
 
-## Навигация
+        <p class="hero__role">System Administrator</p>
 
-<div class="grid cards" markdown>
+        <p class="hero__location">Ростов-на-Дону, Россия</p>
 
-- Резюме
+        <p class="hero__description">
+            Системное администрирование, автоматизация
+            и развитие в направлении DevOps.
+        </p>
 
-    ---
+        <div class="hero__links">
+            <a href="https://github.com/virtuous-hub">GitHub</a>
+            <a href="https://t.me/Nikster111">Telegram</a>
+            <a href="mailto:virtuous431@mail.ru">Email: virtuous431@mail.ru</a>
+        </div>
 
-    Профессиональный опыт, навыки и образование.
-
-    [Подробнее →](resume.md)
-
-- Проекты
-
-    ---
-
-    Личные проекты и автоматизация.
-
-    [Подробнее →](projects.md)
-
-- Контакты
-
-    ---
-
-    Связаться со мной.
-
-    [Подробнее →](contacts.md)
+    </div>
 
 </div>
-
-## Technology Stack
-
-Windows Active Directory, 1С,
-Видеонаблюдение Trassir, Hikvision,
-Linux,
-Python,
-Git Networking,
-Docker, Nginx, Django, FastAPI, SQL,
-Периферийное оборудование, сканеры

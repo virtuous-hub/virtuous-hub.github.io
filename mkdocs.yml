@@ -30,14 +30,13 @@ theme:
     - search.highlight
     - content.code.copy
 
+extra:
+  generator: false
+
 extra_css:
   - stylesheets/extra.css
 
-plugins:
-  - search:
-      lang:
-        - ru
-        - en
+plugins: []
 
 markdown_extensions:
   - admonition
@@ -54,7 +53,7 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - toc:
-      permalink: true
+      permalink: false
 
 copyright: Copyright &copy; Nikita Kostenko
 

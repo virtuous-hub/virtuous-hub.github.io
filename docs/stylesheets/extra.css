@@ -177,8 +177,109 @@
     }
 }
 
+/* Hide GitHub repository statistics */
+.md-source__facts {
+    display: none;
+}
+
 @media screen and (min-width: 900px) {
     .md-typeset .grid.cards > ul {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Hero section */
+
+.md-typeset:has(.hero) > h1 {
+    display: none;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 65vh;
+    gap: 50px;
+    width: 100%;
+}
+
+.hero__image {
+    flex-shrink: 0;
+}
+
+.hero__image img {
+    display: block;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #30363d;
+}
+
+.hero__content {
+    max-width: 550px;
+}
+
+.md-typeset .hero h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #e6edf3;
+    margin: 0 0 10px;
+}
+
+.hero__role {
+    font-size: 1.3rem;
+    color: #58a6ff;
+    font-weight: 500;
+}
+
+.hero__location {
+    color: #8b949e;
+}
+
+.hero__description {
+    color: #c9d1d9;
+    line-height: 1.7;
+}
+
+.hero__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.hero__links a {
+    padding: 8px 18px;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    background: #161b22;
+    transition: 0.2s;
+}
+
+.hero__links a:hover {
+    border-color: #58a6ff;
+    background: #21262d;
+}
+
+@media screen and (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 40px 0;
+    }
+
+    .hero__image img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero__links {
+        justify-content: center;
+    }
+
+    .md-typeset .hero h1 {
+        font-size: 1.8rem;
     }
 }
