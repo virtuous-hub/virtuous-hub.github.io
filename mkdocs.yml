@@ -1,0 +1,60 @@
+site_name: Nikita Kostenko
+site_description: Resume
+repo_name: GitHub
+repo_url: https://github.com/virtuous-hub/virtuous-hub.github.io
+site_url: https://virtuous-hub/virtuous-hub.github.io/
+
+theme:
+  name: material
+  language: ru
+
+  icon:
+    logo: material/console
+    repo: fontawesome/brands/github
+
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+  palette:
+    scheme: slate
+    primary: black
+    accent: blue
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search:
+      lang:
+        - ru
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+copyright: Copyright &copy; Nikita Kostenko
+
+nav:
+  - Главная: index.md
+  - Резюме: resume.md
+  - Проекты: projects.md
+  - База знаний: knowledge.md
+  - HomeLab: homelab.md
+  - Контакты: contacts.md
