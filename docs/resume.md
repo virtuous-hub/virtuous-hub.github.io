@@ -114,4 +114,3 @@ Python SQL Git CI/CD GitHub Actions
 
 - [GitHub](https://github.com/virtuous-hub)
 - [Личные проекты](projects.md)
-- [Техническая база знаний](knowledge.md)

@@ -176,3 +176,9 @@
         font-size: 1.7rem;
     }
 }
+
+@media screen and (min-width: 900px) {
+    .md-typeset .grid.cards > ul {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
